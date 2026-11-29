@@ -58,7 +58,7 @@ pkgs = {
             "Keras==2.4.3",
             "torch==1.6.0",
             "statsmodels==0.11.1",
-            "scikit-learn==0.23.2",
+            "scikit-learn==1.5.0",
             "gym==0.17.2",
         ],
         "docs": [
