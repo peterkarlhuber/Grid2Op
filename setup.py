@@ -50,7 +50,7 @@ pkgs = {
             "scipy==1.4.1",
             "pandas==1.1.0",
             "pandapower==2.3.0",
-            "tqdm==4.48.2",
+            "tqdm==4.66.3",
             "pathlib==1.0.1",
             "networkx==2.4",
             "requests==2.24.0",
