@@ -53,7 +53,7 @@ pkgs = {
             "tqdm==4.48.2",
             "pathlib==1.0.1",
             "networkx==2.4",
-            "requests==2.24.0",
+            "requests==2.33.0",
             "tensorflow==2.3.0",
             "Keras==2.4.3",
             "torch==1.6.0",
