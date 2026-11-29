@@ -46,7 +46,7 @@ pkgs = {
             "gym>=0.17.2",
         ],
         "challenge": [
-            "numpy==1.18.5",
+            "numpy==1.22.0",
             "scipy==1.4.1",
             "pandas==1.1.0",
             "pandapower==2.3.0",
