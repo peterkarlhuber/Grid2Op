@@ -55,7 +55,7 @@ pkgs = {
             "networkx==2.4",
             "requests==2.24.0",
             "tensorflow==2.3.0",
-            "Keras==2.4.3",
+            "Keras==3.15.0",
             "torch==1.6.0",
             "statsmodels==0.11.1",
             "scikit-learn==0.23.2",
